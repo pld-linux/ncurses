@@ -1,11 +1,11 @@
---- ncurses-6.5-20250201/misc/terminfo.src~	2025-01-04 22:02:11.000000000 +0100
-+++ ncurses-6.5-20250201/misc/terminfo.src	2025-02-08 10:47:29.309930740 +0100
-@@ -4895,7 +4895,7 @@ xterm-r6|xterm X11R6 version,
- 	use=ansi+erase, use=ansi+idl, use=ansi+local,
- 	use=ansi+sgrso, use=ansi+sgrul, use=vt220+vtedit,
- 	use=xterm+kbs, use=vt100+enq, use=vt220+sfkeys,
--	use=xterm+r5+fkeys,
-+	use=xterm+pcfkeys,
+--- ncurses-6.6-20260829/misc/terminfo.src~	2026-08-31 22:57:52.983060977 +0200
++++ ncurses-6.6-20260829/misc/terminfo.src	2026-08-31 22:57:52.999727644 +0200
+@@ -5105,7 +5105,7 @@ xterm-r6|xterm X11R6 version,
+ 	use=ansi+idl, use=ansi+local, use=ansi+sgrso,
+ 	use=ansi+sgrul, use=vt220+vtedit, use=xterm+kbs,
+ 	use=vt100+apparrows, use=vt100+enq, use=vt100+tabs,
+-	use=vt220+sfkeys, use=xterm+r5+fkeys,
++	use=vt220+sfkeys, use=xterm+pcfkeys,
  
  xterm-old|antique xterm version,
  	use=xterm-r6,
